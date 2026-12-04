@@ -27,7 +27,6 @@ function criarCelula(col, lin) {
     };
 }
 
-// gera o labirinto usando o algoritmo "backtracking" (mesmo do original)
 function gerarLabirinto() {
     labirinto = [];
     for (let lin = 0; lin < LINHAS; lin++) {
@@ -115,7 +114,6 @@ function desenhar(caminhoSolucao = null) {
     ctx.fillStyle = "#1a1a1a";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    // caminho da dica (verde, atrás de tudo)
     if (caminhoSolucao) {
         ctx.strokeStyle = "#2ecc71";
         ctx.lineWidth = 8;
@@ -151,9 +149,7 @@ function desenhar(caminhoSolucao = null) {
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
 
-    // chegada (casinha)
     ctx.fillText("🏠", chegada.col * TAM + TAM / 2, chegada.lin * TAM + TAM / 2);
-    // jogador (emoji)
     ctx.fillText("🗿", jogador.col * TAM + TAM / 2, jogador.lin * TAM + TAM / 2);
 }
 
