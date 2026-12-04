@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #232526, #414345);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    user-select: none;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+#info {
+    margin-bottom: 15px;
+    color: #ccc;
+    font-size: 15px;
+    text-align: center;
+}
+
+#canvas {
+    background: #1a1a1a;
+    border: 3px solid #fff;
+    border-radius: 8px;
+    max-width: 90vw;
+    touch-action: manipulation;
+}
+
+#placar {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+#placar strong {
+    color: #ffd700;
+}
+
+#controles {
+    display: grid;
+    grid-template-columns: repeat(3, 70px);
+    gap: 8px;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.btn {
+    width: 70px;
+    height: 70px;
+    font-size: 30px;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.btn:active {
+    background: #666;
+    transform: scale(0.95);
+}
+
+#msg {
+    margin-top: 18px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #2ecc71;
+    min-height: 30px;
+    text-align: center;
+}
+
+#acoes {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.acao {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#reiniciar {
+    background: #ffd700;
+    color: #1a1a1a;
+}
+
+#reiniciar:hover {
+    background: #ffea00;
+}
+
+#dica {
+    background: #3498db;
+    color: #fff;
+}
+
+#dica:hover {
+    background: #5dade2;
+}

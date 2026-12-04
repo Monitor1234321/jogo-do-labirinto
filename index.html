@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogo do Labirinto</title>
+<link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+<h1>🏠 Labirinto</h1>
+<p id="info">Use as setas do teclado ou os botões para chegar até a casinha!</p>
+
+<div id="jogo">
+    <canvas id="canvas"></canvas>
+</div>
+
+<div id="placar">
+    <span>👣 Passos: <strong id="passos">0</strong></span>
+    <span>⏱️ Tempo: <strong id="tempo">0s</strong></span>
+</div>
+
+<div id="controles">
+    <div></div>
+    <button class="btn" id="cima" aria-label="Mover para cima">⬆</button>
+    <div></div>
+    <button class="btn" id="esq" aria-label="Mover para a esquerda">⬅</button>
+    <button class="btn" id="baixo" aria-label="Mover para baixo">⬇</button>
+    <button class="btn" id="dir" aria-label="Mover para a direita">➡</button>
+</div>
+
+<p id="msg"></p>
+
+<div id="acoes">
+    <button id="dica" class="acao">💡 Dica</button>
+    <button id="reiniciar" class="acao">🔄 Novo labirinto</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
